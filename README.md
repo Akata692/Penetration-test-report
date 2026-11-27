@@ -117,3 +117,10 @@ SQL injection, authentication bypass,no remote code execution, privilege escalat
 ## Disclaimer
 
 This repository is for educational and portfolio documentation. Perform security testing only on systems you own or have explicit written permission to assess. Do not publish personal data, medical records, credentials, password hashes, or unredacted screenshots. Findings must be validated with the authorized asset owner before being represented as confirmed vulnerabilities.
+
+# Author
+Nicholas Gyemfi 
+
+Cybersecurity Entusiast
+
+LinkedIn: [https://www.linkedin.com/in/nic-gyim/](https://www.linkedin.com/in/nic-gyim/)
